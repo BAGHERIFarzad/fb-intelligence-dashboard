@@ -5,10 +5,23 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-3178c6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff.svg?logo=vite&logoColor=white)](https://vite.dev)
 [![FB Components](https://img.shields.io/badge/FB%20Components-0.1.8-62d6a4.svg)](https://github.com/BAGHERIFarzad/fb-components)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel)](https://fb-intelligence-dashboard-ten.vercel.app/)
 
 A premium dark operations dashboard demonstrating real MCP-assisted React development. GitHub Copilot worked with the public FB Components MCP server to discover components, verify public APIs and source, and implement six actual components from the published `@farzadbagheri/fb-components` package in a React 19, TypeScript, and Vite application.
 
 All metrics, agent states, refresh updates, and assistant responses are **simulated**. The dashboard is a deterministic frontend demo; it does not connect to a real AI provider, live monitoring system, or production backend.
+
+## Live Demo
+
+Experience FB Intelligence directly in your browser:
+
+**[Launch FB Intelligence — AI Operations Dashboard](https://fb-intelligence-dashboard-ten.vercel.app/)**
+
+No installation, account, or API key is required.
+
+The live application demonstrates six published FB Components, responsive dashboard design, interactive analytics, agent monitoring, and simulated AI assistant responses.
+
+Built with React, TypeScript, Vite, and FB Components through real MCP-assisted development. Deployed on Vercel.
 
 ## Screenshots
 
