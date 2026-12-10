@@ -42,10 +42,11 @@ If VS Code reports that the server was not discovered, reload the VS Code window
 
 ## Available MCP Tools
 
-The connected public component MCP exposes seven tool operations:
+The production public component MCP exposes eight tool operations:
 
 | Tool | Purpose |
 | --- | --- |
+| `list_components` | Retrieve the component catalog |
 | `recommend_components` | Recommend components for a UI goal or user need |
 | `search_components` | Search components by name, category, description, or technology |
 | `get_component` | Retrieve component metadata, tier, technologies, exports, and source availability |
@@ -53,8 +54,6 @@ The connected public component MCP exposes seven tool operations:
 | `get_source` | Retrieve public TypeScript and CSS source for an available public component |
 | `get_installation` | Retrieve package installation and import guidance |
 | `get_dependencies` | Retrieve package dependencies needed by a component |
-
-A separate `list_components` operation is not exposed by the connected public MCP in this workspace.
 
 Tool availability can depend on VS Code and MCP server configuration. Only public components are used here.
 

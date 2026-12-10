@@ -177,3 +177,9 @@ The production build is written to `dist/`.
 
 - [Architecture](docs/architecture.md)
 - [MCP Integration](docs/mcp-integration.md)
+
+## License
+
+This project is released under the MIT License.
+
+See [LICENSE](./LICENSE) for details.
