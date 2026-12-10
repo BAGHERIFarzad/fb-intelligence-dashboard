@@ -1,0 +1,9 @@
+
+{
+  "servers": {
+    "fb-components": {
+      "type": "http",
+      "url": "https://farzadbagheri.com/api/mcp"
+    }
+  }
+}
